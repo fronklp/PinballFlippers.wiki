@@ -19,6 +19,8 @@ The initial design that I chose to implement can be seen above. The solenoid was
 
 Without the rubber band, the force created from the solenoid was enough to rotate the flipper at least 20 degrees, which is ideal for hitting a pinball. However, the connection of the rubber band caused too much tension to allow the solenoid to fully extend, causing the flipper to only turn a few degrees. This is can most likely be attributed to the force being dampened during the multiple exchanges of force. The motion had to go through the following path: solenoid -> cardboard -> axle -> flipper. I decided that the best way to fix this issue was to eliminate the middle men of this equation and connect the solenoid directly to the flipper.
 ## Final Design & Results
+![IMG_7104](https://github.com/fronklp/PinballFlippers/assets/148278491/e8537f21-9883-4fe6-bed6-f2f3e4266318)
+![IMG_7105](https://github.com/fronklp/PinballFlippers/assets/148278491/34ac15cf-0f48-4a49-bae0-ee44f37e1983)
 
 ## Conclusion
  
