@@ -20,11 +20,15 @@ The initial design that I chose to implement can be seen above. The solenoid was
 Without the rubber band, the force created from the solenoid was enough to rotate the flipper at least 20 degrees, which is ideal for hitting a pinball. However, the connection of the rubber band caused too much tension to allow the solenoid to fully extend, causing the flipper to only turn a few degrees. This is can most likely be attributed to the force being dampened during the multiple exchanges of force. The motion had to go through the following path: solenoid -> cardboard -> axle -> flipper. I decided that the best way to fix this issue was to eliminate the middle men of this equation and connect the solenoid directly to the flipper.
 ## Final Design & Results
 ![IMG_7104](https://github.com/fronklp/PinballFlippers/assets/148278491/e8537f21-9883-4fe6-bed6-f2f3e4266318)
-### Solenoid Inactive
+_**Solenoid Inactive**_
+
 ![IMG_7105](https://github.com/fronklp/PinballFlippers/assets/148278491/34ac15cf-0f48-4a49-bae0-ee44f37e1983)
-### Solenoid Active
+_**Solenoid Active**_
+
 The final flipper design that I implemented was much simpler than the initial design. The solenoid was above the playfield and directly behind the flipper. When activated, the full force of the solenoid would go directly into the flipper, rotating it the desired 20 degrees. Once deactivated, the attached rubber band would pull the flipper back to its original position. One important design note is that the rubber band is attached through the back of the moving piston of the solenoid. This allows for less force of tension when the piston is extended, and increased tension when the piston goes back to its deactivated position. This was done in order to counter the issue of too much tension going against the force produced by the active piston in the original design.
-![IMG_7106](https://github.com/fronklp/PinballFlippers/assets/148278491/51a454da-3213-4f13-b160-7090d7a5e939)
+
+![IMG_7106](https://github.com/fronklp/PinballFlippers/assets/148278491/5d0eb9fd-4014-47ae-b820-880b1736c4e7)
+
 
 ## Conclusion
  
