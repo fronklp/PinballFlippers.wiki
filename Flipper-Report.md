@@ -36,8 +36,11 @@ The right solenoid has an undiagnosed issue which causes it to not react to the 
 
 Below are a few videos taken during the process of building this design.
 
-First work flipper: https://youtube.com/shorts/xkW2wZFX9f0 
-Flipper hitting pinball: https://youtube.com/shorts/eK55cuEgOS4 
-Both working flippers: https://youtube.com/shorts/pm4EHSCZJB4 
-## Conclusion
+First working flipper: https://youtube.com/shorts/xkW2wZFX9f0
  
+Flipper hitting pinball: https://youtube.com/shorts/eK55cuEgOS4 
+
+Both working flippers: https://youtube.com/shorts/pm4EHSCZJB4 
+
+## Conclusion
+I would consider this project to be a success, as the flippers are able to fulfill their intended use of hitting a pinball across the playing surface. There are a few quality changes that I would make to the design if I were to continue working on it. First, I would use larger push buttons as the buttons that were used in this design were small and difficult to interface with. I would also replace the rubber bands with springs, as springs are more likely to hold onto their initial structure as time goes on. This project gave me a great grasp of the design process as a whole, along with valuable experience of interfacing with electrical components.
