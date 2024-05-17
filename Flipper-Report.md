@@ -28,7 +28,8 @@ _**Solenoid Active**_
 The final flipper design that I implemented was much simpler than the initial design. The solenoid was above the playfield and directly behind the flipper. When activated, the full force of the solenoid would go directly into the flipper, rotating it the desired 20 degrees. Once deactivated, the attached rubber band would pull the flipper back to its original position. One important design note is that the rubber band is attached through the back of the moving piston of the solenoid. This allows for less force of tension when the piston is extended, and increased tension when the piston goes back to its deactivated position. This was done in order to counter the issue of too much tension going against the force produced by the active piston in the original design.
 
 ![IMG_7106](https://github.com/fronklp/PinballFlippers/assets/148278491/5d0eb9fd-4014-47ae-b820-880b1736c4e7)
+**_Final Design_**
 
-
+As you can see in the final design image, the flippers were set up on the board in a way that allows for the ball to roll between them if the player doesn't properly operate the flippers. This is a primary function of pinball, and is included in most pinball builds. Another important aspect to note in this image is the wiring. The solenoids both have two black wires which can be connected to positive or negative in either order. As you can see on the left solenoid, one of the black wires is connected directly to one of the two nodes on the 12V power supply adapter (green piece). The other node on the power supply is connected to a button on the breadboard. On the other side of the button is a wire that is soldered to the second black wire coming from the solenoid completing the circuit. 
 ## Conclusion
  
