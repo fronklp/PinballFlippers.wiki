@@ -13,11 +13,12 @@ https://www.amazon.com/dp/B077PW5JC3?psc=1&ref=ppx_yo2ov_dt_b_product_details
 - Cardboard: The pinball kit our team used was made of cardboard, and I used the cardboard flippers from the pinball kit. Cardboard is a hard enough material to apply the necessary force to the pinball.
 - Bolts: The pinball flippers needed to turn around an axis that stayed in place, so I used a pair of bolts. They're very sturdy and allow for smooth rotation.
 - Rubber Bands: Rubber bands are a very important part of this design. Each flipper is connected to a rubber band that pulls the flipper back to its initial position once the solenoid is deactivated.
-## Design
+## Initial Design
+![IMG_7096](https://github.com/fronklp/PinballFlippers/assets/148278491/fb769c7d-c884-4c4f-96d8-4b7fa65f9575)
+The initial design that I chose to implement can be seen above. The solenoid was attached below the play surface, and when activated, would push a piece of cardboard connected to the rotating axis of the bolt. The cardboard being pressed would cause the whole axis to rotate, including the flipper which was attached to the same axis above the playfield. The final piece of this design was the rubber band attached to the cardboard below the playing surface. This rubber band would pull the cardboard and axis back to its original position when the solenoid is deactivated. 
 
-## Construction & Implementation
-
-## Results
+Without the rubber band, the force created from the solenoid was enough to rotate the flipper at least 20 degrees, which is ideal for hitting a pinball. However, the connection of the rubber band caused too much tension to allow the solenoid to fully extend, causing the flipper to only turn a few degrees. This is can most likely be attributed to the force being dampened during the multiple exchanges of force. The motion had to go through the following path: solenoid -> cardboard -> axle -> flipper. I decided that the best way to fix this issue was to eliminate the middle men of this equation and connect the solenoid directly to the flipper.
+## Final Design & Results
 
 ## Conclusion
  
