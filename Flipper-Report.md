@@ -1,4 +1,4 @@
-# Introduction
+# Project Introduction
 In this project, I designed and built a pair of pinball flippers using 12V solenoids. These flippers were part of a larger pinball machine project that will be linked below but not detailed within this report. Flippers are a pivotal part of any pinball machine, and the mechanization of these flippers allows for much more consistent and quality gameplay. 
 ## Introduction to Solenoids
 ![image](https://github.com/fronklp/PinballFlippers/assets/148278491/59db1c32-0f15-4bb9-a6cb-82780944c175)
@@ -23,5 +23,8 @@ Without the rubber band, the force created from the solenoid was enough to rotat
 ### Solenoid Inactive
 ![IMG_7105](https://github.com/fronklp/PinballFlippers/assets/148278491/34ac15cf-0f48-4a49-bae0-ee44f37e1983)
 ### Solenoid Active
+The final flipper design that I implemented was much simpler than the initial design. The solenoid was above the playfield and directly behind the flipper. When activated, the full force of the solenoid would go directly into the flipper, rotating it the desired 20 degrees. Once deactivated, the attached rubber band would pull the flipper back to its original position. One important design note is that the rubber band is attached through the back of the moving piston of the solenoid. This allows for less force of tension when the piston is extended, and increased tension when the piston goes back to its deactivated position. This was done in order to counter the issue of too much tension going against the force produced by the active piston in the original design.
+![IMG_7106](https://github.com/fronklp/PinballFlippers/assets/148278491/51a454da-3213-4f13-b160-7090d7a5e939)
+
 ## Conclusion
  
